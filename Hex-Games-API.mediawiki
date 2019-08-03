@@ -2,20 +2,20 @@
 
 ==Data structures==
 ===Cell===
-{
+ {
    r: 0,
    c: 0
-}
+ }
 ===Pose===
-{
+ {
    cell: <b>Cell</b>
    rot: 0
-}
+ }
 ===Piece===
-{
-pose: <b>Pose</b>
-id: 'piece1', type: 'rook', color: 'black', player: 0
-}
+ {
+   pose: <b>Pose</b>
+   id: 'piece1', type: 'rook', color: 'black', player: 0
+ }
 
 ==Create Game==
 {| border=1
