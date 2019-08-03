@@ -14,7 +14,10 @@
 ===Piece===
  {
    pose: <b>Pose</b>
-   id: 'piece1', type: 'rook', color: 'black', player: 0
+   id: 'piece1',
+   type: 'rook',
+   color: 'black',
+   player: 0
  }
 
 ==Create Game==
