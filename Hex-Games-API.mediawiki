@@ -1,5 +1,22 @@
 =Game API=
 
+==Data structures==
+===Cell===
+{
+   r: 0,
+   c: 0
+}
+===Pose===
+{
+   cell: <b>Cell</b>
+   rot: 0
+}
+===Piece===
+{
+pose: <b>Pose</b>
+id: 'piece1', type: 'rook', color: 'black', player: 0
+}
+
 ==Create Game==
 {| border=1
 |-
@@ -114,8 +131,8 @@ OR
 {
   event: 'piece_map',
   replace: true,
-  cells: [
-    {r:0, c: 0, id: 'piece1', type: 'rook', color: 'black', player: 0},
+  pieces: [
+    {pose: {r:0, c: 0, rot: 0}, piece: {id: 'piece1', type: 'rook', color: 'black', player: 0}},
     {r:-1, c: 1, id: 'piece2', type: 'night', color: 'black', player: 0},
     {r:2, c: 3, id: 'piece3', type: 'rook', color: 'white', player: 1},
     {r:3, c: 3, id: 'piece4', type: 'night', color: 'white', player: 1},
