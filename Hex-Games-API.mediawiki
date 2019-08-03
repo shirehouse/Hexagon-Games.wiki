@@ -135,10 +135,9 @@ OR
   event: 'piece_map',
   replace: true,
   pieces: [
-    {pose: {r:0, c: 0, rot: 0}, piece: {id: 'piece1', type: 'rook', color: 'black', player: 0}},
-    {r:-1, c: 1, id: 'piece2', type: 'night', color: 'black', player: 0},
-    {r:2, c: 3, id: 'piece3', type: 'rook', color: 'white', player: 1},
-    {r:3, c: 3, id: 'piece4', type: 'night', color: 'white', player: 1},
+    {pose: {cell: {r:0, c: 0}, rot: 0}, id: 'piece1', type: 'rook', color: 'black', player: 0}},
+    <b>Piece</b>,
+    <b>Piece</b>, ...
   ]
 }
 </pre>
@@ -165,17 +164,14 @@ OR
 {
   event: 'piece_possible_moves',
   enabled: true,
-  cells: [
-    {r:-1, c: -1},
-    {r:-1, c: 1},
-    {r:0, c: 0},
-    {r:0, c: 1},
+  pieces: [
+    <b>Piece</b>
   ]
 }
 </pre>
 |}
 
-==Move Piece==
+==Take Action==
 {| border=1
 |-
 ! Request
@@ -184,16 +180,12 @@ OR
 | valign=top |
 <pre>
 {
-  event: 'move_piece',
+  event: 'take_action',
   id: 123456,
-  from: {
-    r: 1,
-    c: 1
-  },
-  to: {
-    r: 0,
-    c: 0
-  }
+  pieces: [
+     <b>Piece</b>,
+     <b>Piece</b>,...
+  ]
 }
 </pre>
 |
